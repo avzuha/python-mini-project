@@ -491,9 +491,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
       </a>
     </td>
     <td align="center" width="120">
-      <a href="https://github.com/aspartic-gthb">
-        <img src="https://github.com/aspartic-gthb.png?size=100" width="100" height="100" style="border-radius:50%; border:2px solid #555;" alt="aspartic-gthb" /><br />
-        <sub><b>@aspartic-gthb</b></sub>
+      <a href="https://github.com/aspartic-9">
+        <img src="https://github.com/aspartic-9.png?size=100" width="100" height="100" style="border-radius:50%; border:2px solid #555;" alt="aspartic-9" /><br />
+        <sub><b>@aspartic-9</b></sub>
       </a>
     </td>
     <td align="center" width="120">
